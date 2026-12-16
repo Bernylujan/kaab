@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Alertas de riesgo, precios de referencia y origen documentado para apicultores y meliponicultores de Yucatán.">
+<title>Kaab · Tecnología para cuidar a las abejas y su miel</title>
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="styles.css">
+<script src="kaab.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#inicio"><img src="assets/favicon.png" alt="" width="24" height="24"> KAAB</a>
+  <button class="menu-button" type="button" aria-expanded="false" aria-controls="navegacion">Menú</button>
+  <nav id="navegacion" aria-label="Principal">
+    <a href="#inicio">Inicio</a><a href="#como-funciona">Cómo funciona</a><a href="#para-quien">Para quién</a><a href="#nosotros">Nosotros</a>
+  </nav>
+  <a class="button outline" href="#contacto">Contacto</a>
+</header>
+<main>
+  <section class="hero" id="inicio">
+    <div>
+      <h1>Kaab, tecnología para cuidar a las abejas y su miel.</h1>
+      <p>Alertas de riesgo, precios de referencia y origen documentado para apicultores y meliponicultores de Yucatán.</p>
+      <div class="actions"><a class="button" href="#contacto">Contáctanos</a><a class="button outline" href="#beneficios">Conoce Kaab</a></div>
+    </div>
+  </section>
+  <section class="section wrap" id="beneficios">
+    <p class="recognition">🏅 Reconocido en el Premio a la Innovación Mexicana 2026, InnovaFest Mérida.</p>
+    <h2 class="center">Qué puedes hacer con Kaab</h2>
+    <div class="benefits">
+      <article class="card"><h3>Mapa y alertas</h3><img class="benefit-demo" data-demo="mapa-y-alertas" src="assets/mapa-y-alertas-0.jpg" alt="Demostración del mapa de colmenas y del aviso de riesgo" width="420" height="220"><p>Ubica tus colmenas y recibe avisos por WhatsApp cuando hay un incendio o inundación cerca.</p></article>
+      <article class="card"><h3>Precios de referencia</h3><img class="benefit-demo" data-demo="precios-de-referencia" src="assets/precios-de-referencia-0.jpg" alt="Demostración de una consulta de precios de miel" width="420" height="220"><p>Consulta precios por tipo de miel, mercado, fecha y fuente para negociar mejor.</p></article>
+      <article class="card"><h3>Origen por lote</h3><img class="benefit-demo" data-demo="origen-por-lote" src="assets/origen-por-lote-0.jpg" alt="Demostración de la consulta de un folio" width="420" height="220"><p>Cada lote lleva un folio que respalda de dónde viene tu miel.</p></article>
+    </div>
+    <button type="button" class="text-control" id="reproducir-beneficios">Reproducir demostraciones</button>
+  </section>
+  <section class="banner colmena wrap" aria-labelledby="cada-colmena">
+    <div><h2 id="cada-colmena">Cada colmena cuenta</h2><p>Tecnología y comunidad para proteger a quienes cuidan a las abejas.</p><a class="button outline" href="#piloto">Súmate al piloto</a></div>
+    <span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Abeja_melipona.jpg">Foto de Rossaliz</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · recorte y oscurecimiento</span>
+  </section>
+  <section class="section wrap journey" id="como-funciona">
+    <img class="journey-photo" src="assets/flujo.jpg" alt="Productor con un teléfono junto a un jobón">
+    <div class="journey-content">
+      <h2>Cómo funciona</h2>
+      <div class="card journey-card">
+        <p class="step-count" id="paso-cuenta">Paso 1 de 5</p>
+        <h3 id="paso-titulo">Registra tu sitio</h3>
+        <p id="paso-texto">Ubica tu apiario o meliponario en el mapa.</p>
+        <img id="paso-demo" src="assets/paso-0-0.jpg" alt="Vista de la plataforma Kaab durante el paso seleccionado" width="600" height="334">
+        <div class="step-actions">
+          <button class="outline" type="button" id="paso-anterior" aria-label="Paso anterior">←</button>
+          <button class="outline" type="button" id="reproducir-paso">Reproducir paso</button>
+          <button class="outline" type="button" id="paso-siguiente" aria-label="Paso siguiente">→</button>
+        </div>
+        <p class="sr-only" id="paso-estado" role="status"></p>
+      </div>
+    </div>
+  </section>
+  <section class="section audience" id="para-quien">
+    <div class="wrap split">
+      <div class="collage">
+        <img src="assets/productores.jpg" alt="Productora trabajando con un jobón">
+        <img src="assets/compradores.jpg" alt="Miel de productores locales">
+        <img src="assets/aliados.jpg" alt="Comunidad trabajando junto a las colmenas">
+        <a class="button" href="#contacto">Quiero participar</a>
+      </div>
+      <div><h2>Para quién es Kaab</h2>
+        <div class="profiles">
+          <article class="card"><h3>Productores</h3><p>Apicultores y meliponicultores pueden recibir avisos, consultar precios y registrar lotes.</p></article>
+          <article class="card"><h3>Compradores</h3><p>Con un folio pueden consultar la región de origen y el estado de revisión del lote.</p></article>
+          <article class="card"><h3>Aliados e instituciones</h3><p>Gobiernos, asociaciones y universidades pueden colaborar para impulsar la apicultura con datos.</p></article>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="banner miel wrap" aria-labelledby="a-tu-mesa">
+    <div><h2 id="a-tu-mesa">Del meliponario a tu mesa</h2><p>Kaab protege las colmenas y respalda el origen de cada lote de miel.</p><a class="button outline" href="#como-funciona">Descubre cómo</a></div>
+  </section>
+  <section class="section pilot" id="piloto">
+    <div class="wrap split">
+      <div><h2>Piloto en Yucatán</h2><p>Vamos a probar Kaab durante tres meses con una comunidad productora voluntaria y una organización local.</p><p>Si eres productor o representas a una asociación o institución, escríbenos para participar.</p><a class="button" href="#contacto">Quiero participar</a></div>
+      <div class="measures"><h3>Qué vamos a medir</h3>
+        <div class="diagram"><div class="months"><strong>3 meses</strong><small>de piloto</small></div>
+          <ul><li><strong>Atención a los avisos</strong><span>Cuánto tarda en atenderse cada aviso.</span></li><li><strong>Confirmación en campo</strong><span>Qué alertas se confirman en campo.</span></li><li><strong>Origen documentado</strong><span>Cuántos lotes tienen origen documentado.</span></li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section about wrap" id="nosotros">
+    <div class="about-photo"><h2>Nosotros</h2><p>Desde Michoacán, unimos tecnología y trabajo de campo para cuidar a las abejas y apoyar a quienes viven de ellas.</p></div>
+    <div class="card mission"><div><h3>Misión</h3><p>Ayudar a los productores a cuidar sus colmenas, vender mejor y demostrar el origen de su miel.</p></div><div><h3>Visión</h3><p>Ser la referencia en México para el cuidado de las abejas y la trazabilidad de la miel, empezando por Yucatán.</p></div></div>
+    <a class="button" href="#contacto">Quiero participar</a>
+  </section>
+  <section class="section contact" id="contacto">
+    <div class="wrap split">
+      <div><h2>Hablemos</h2><p>Si quieres sumarte al piloto, comprar miel con origen documentado o colaborar con Kaab, déjanos tus datos.</p><img class="contact-photo" src="assets/contacto.jpg" alt="Manos de un meliponicultor en un jobón"></div>
+      <div class="card form-card">
+        <form id="formulario" aria-describedby="aviso-formulario">
+          <label>Nombre<input name="nombre" placeholder="Tu nombre" autocomplete="name" required></label>
+          <fieldset><legend>Soy</legend><div class="roles">
+            <label><input type="radio" name="perfil" value="productor" required> Productor</label><label><input type="radio" name="perfil" value="comprador"> Comprador</label><label><input type="radio" name="perfil" value="institucion"> Institución</label><label><input type="radio" name="perfil" value="otro"> Otro</label>
+          </div></fieldset>
+          <div class="contact-fields"><label>Correo<input type="email" name="correo" placeholder="nombre@correo.com" autocomplete="email" required></label><label>WhatsApp (opcional)<input type="tel" name="whatsapp" placeholder="Tu número con lada" autocomplete="tel"></label></div>
+          <label>Mensaje<textarea name="mensaje" rows="3" placeholder="Cuéntanos en qué podemos ayudarte." required></textarea></label>
+          <p class="form-note" id="aviso-formulario">Formulario de demostración. Usa datos ficticios.</p>
+          <button class="button" type="submit">Enviar mensaje</button>
+        </form>
+        <div id="confirmacion" hidden><h3 tabindex="-1">Recibimos tu mensaje.</h3><p>Tu envío se simuló correctamente.</p><button class="button" type="button" id="reiniciar">Enviar otro mensaje</button></div>
+        <p class="sr-only" id="estado-contacto" role="status"></p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap footer-grid">
+    <div><a class="brand" href="#inicio"><img src="assets/favicon.png" alt="" width="24" height="24"> KAAB</a><p>Tecnología para cuidar a las abejas y su miel.</p></div>
+    <div><strong>Explora</strong><a href="#inicio">Inicio</a><a href="#como-funciona">Cómo funciona</a><a href="#para-quien">Para quién es Kaab</a></div>
+    <div><strong>Participa</strong><a href="#piloto">Piloto en Yucatán</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a></div>
+    <div class="footer-bottom"><p>© 2026 Kaab · Mérida, Yucatán</p><details><summary>Aviso de privacidad</summary><p>El formulario de esta página es una demostración. Los datos escritos no se transmiten ni se guardan.</p></details><a href="#inicio">Volver arriba</a></div>
+  </div>
+</footer>
+</body>
+</html>

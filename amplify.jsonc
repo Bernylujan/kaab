@@ -1,0 +1,8 @@
+{
+  "name": "kaab",
+  "deploy": {
+    "install": "echo sin dependencias",
+    "build": "mkdir -p dist && cp -r index.html assets kaab.js demos.js styles.css dist/",
+    "output_directory": "dist"
+  }
+}

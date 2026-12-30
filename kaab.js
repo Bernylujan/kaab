@@ -38,6 +38,10 @@ const form = document.querySelector('#formulario');
 const send = form.querySelector('[type=submit]');
 const confirmation = document.querySelector('#confirmacion');
 const contactStatus = document.querySelector('#estado-contacto');
+const contactError = document.querySelector('#error-contacto');
+// La página publicada usa la app real; las vistas previas usan la app de Preview.
+const live = ['kaab.bcnbi.com', 'kaab-dxzjcn.amplify.app'].includes(location.hostname);
+const contactUrl = (live ? 'https://kaab.amplify.app' : 'https://preview-4k2a--kaab.amplify.app') + '/api/contacto';
 
 form.addEventListener('submit', event => {
   event.preventDefault();
@@ -53,15 +57,27 @@ form.addEventListener('submit', event => {
   send.disabled = true;
   send.textContent = 'Enviando…';
   contactStatus.textContent = 'Enviando mensaje.';
-  setTimeout(() => {
-    form.reset();
-    form.hidden = true;
-    confirmation.hidden = false;
-    contactStatus.textContent = '';
-    send.textContent = 'Enviar mensaje';
-    send.disabled = false;
-    confirmation.querySelector('h3').focus();
-  }, 650);
+  contactError.hidden = true;
+  const data = Object.fromEntries(new FormData(form));
+  fetch(contactUrl, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data), signal: AbortSignal.timeout(25000) })
+    .then(async response => {
+      if (!response.ok) throw new Error(response.status === 400 ? (await response.json()).error : '');
+      form.reset();
+      form.hidden = true;
+      confirmation.hidden = false;
+      confirmation.querySelector('h3').focus();
+    })
+    .catch(error => {
+      // Un mensaje nuestro solo llega con status 400; lo demás es falta de señal o falla del servicio. Lo escrito se conserva.
+      const own = error.constructor === Error && error.message;
+      contactError.querySelector('span').textContent = own || 'No pudimos enviar tu mensaje. Revisa tu conexión e inténtalo de nuevo.';
+      contactError.hidden = false;
+    })
+    .finally(() => {
+      contactStatus.textContent = '';
+      send.textContent = 'Enviar mensaje';
+      send.disabled = false;
+    });
 });
 
 document.querySelector('#reiniciar').addEventListener('click', () => {
